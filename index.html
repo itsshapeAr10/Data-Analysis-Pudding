@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisis Data Penjualan Pudding - SH1</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #0a0f1c;
+            color: #e6f1ff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f172a, #020617);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 2px solid #1e293b;
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        section {
+            background: #020617;
+            margin-bottom: 25px;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #1e293b;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.08);
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        p {
+            color: #cbd5f5;
+        }
+
+        .graph {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .graph img {
+            width: 100%;
+            max-width: 700px;
+            border-radius: 10px;
+            border: 1px solid #1e293b;
+        }
+
+        .caption {
+            margin-top: 10px;
+            font-size: 0.95rem;
+            color: #94a3b8;
+        }
+
+        .profile {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .profile img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 2px solid #38bdf8;
+            object-fit: cover;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #0ea5e9;
+            padding: 5px 10px;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            margin: 5px 5px 0 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #1e293b;
+            color: #64748b;
+        }
+
+        a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Data Analysis Project: Penjualan Pudding</h1>
+    <p class="subtitle">Analisis Data & Publikasi Web - Informatika (SH1)</p>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>📊 Deskripsi Dataset</h2>
+        <p>
+            Dataset ini berisi data penjualan pudding selama 20 hari dengan beberapa varian rasa seperti Coklat, Vanilla, Oreo, dan Strawberry. 
+            Data mencakup tanggal penjualan, jumlah terjual, harga, dan total pendapatan harian.
+            Dataset digunakan untuk menganalisis tren penjualan dan performa produk.
+        </p>
+    </section>
+
+    <section>
+        <h2>⚙️ Langkah Analisis Data</h2>
+        <p>
+            1. Mengumpulkan dataset penjualan pudding dalam format CSV/Excel.<br>
+            2. Mengolah data menggunakan Python di Google Colab (Pandas & Matplotlib).<br>
+            3. Membersihkan dan memperbaiki format data.<br>
+            4. Membuat visualisasi grafik penjualan dan pendapatan.<br>
+            5. Menarik insight dan rekomendasi berdasarkan hasil analisis.
+        </p>
+    </section>
+
+    <section>
+        <h2>📈 Grafik 1: Penjualan Pudding per Hari</h2>
+        <div class="graph">
+            <img src="img/grafik1.png" alt="Grafik Penjualan">
+            <p class="caption">
+                Grafik menunjukkan tren jumlah penjualan pudding setiap hari. Terlihat adanya peningkatan penjualan di beberapa hari tertentu.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2>🍫 Grafik 2: Total Penjualan Berdasarkan Varian Rasa</h2>
+        <div class="graph">
+            <img src="img/grafik2.png" alt="Grafik Varian Rasa">
+            <p class="caption">
+                Grafik batang menunjukkan bahwa varian rasa Coklat merupakan rasa paling laris dibandingkan varian lainnya.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2>💰 Grafik 3: Pendapatan per Hari</h2>
+        <div class="graph">
+            <img src="img/grafik3.png" alt="Grafik Pendapatan">
+            <p class="caption">
+                Grafik ini menunjukkan perubahan total pendapatan harian yang dipengaruhi oleh jumlah penjualan pudding.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2>🧠 Insight & Rekomendasi</h2>
+        <p>
+            Berdasarkan hasil analisis data, penjualan pudding mengalami tren peningkatan seiring waktu.
+            Varian rasa Coklat menjadi produk paling diminati oleh konsumen.
+            Rekomendasi: fokus produksi pada rasa terlaris, meningkatkan promosi pada hari dengan penjualan rendah, 
+            serta menambah inovasi varian rasa untuk meningkatkan daya tarik pasar siswa.
+        </p>
+    </section>
+
+    <section>
+        <h2>👩‍💻 Profile Pembuat</h2>
+        <div class="profile">
+            <!-- Ganti foto.jpg dengan foto kamu -->
+            <img src="img/foto.jpg" alt="Foto Pembuat">
+            <div>
+                <p><strong>Nama:</strong> (Isi Nama Kamu)</p>
+                <p><strong>Kelas:</strong> XI (Isi Kelas Kamu)</p>
+                <p><strong>Project:</strong> Analisis Data Penjualan Pudding</p>
+                <p><strong>Achievement:</strong></p>
+                <span class="badge">Peserta Lomba Fotografi</span>
+                <span class="badge">Ekstrakurikuler Sinematografi</span>
+                <span class="badge">Project Data Analysis SH1</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>🔗 Source Code & File Project</h2>
+        <p>
+            Link Repository GitHub: <br>
+            <a href="#">(Tempel Link GitHub Kamu di Sini)</a>
+        </p>
+        <p>
+            Notebook Google Colab & Dataset tersedia di repository sebagai bentuk transparansi analisis.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 | Data Analysis Project - Informatika SH1</p>
+</footer>
+
+</body>
+</html>
